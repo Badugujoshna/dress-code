@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dress Color Recommender</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Dress Color Recommender</h2>
+    <!-- Step 1 -->
+    <div id="step1">
+      <label for="skinTone">Select your skin tone:</label>
+      <select id="skinTone">
+        <option value="" disabled selected>Select tone</option>
+        <option value="very_fair">Very Fair (Type I)</option>
+        <option value="fair">Fair (Type II)</option>
+        <option value="light_medium">Light Medium (Type III)</option>
+        <option value="medium">Medium (Type IV)</option>
+        <option value="olive">Olive (Type V)</option>
+        <option value="dark">Dark (Type VI)</option>
+        <option value="deep_dark">Deep Dark</option>
+        <option value="ebony">Ebony</option>
+        <option value="mahogany">Mahogany</option>
+      </select>
+      <label for="ownedColors">Enter your owned dress colors (comma-separated):</label>
+      <input
+        type="text"
+        id="ownedColors"
+        placeholder="e.g. Red, Green, White, Black"
+      />
+      <button id="startBtn">Next</button>
+    </div>
+    <!-- Step 2 -->
+    <div id="step2" class="hidden">
+      <label for="daySelect">Select a day:</label>
+      <select id="daySelect">
+        <option value="" disabled selected>Select a day</option>
+        <option value="Sunday">Sunday</option>
+        <option value="Monday">Monday</option>
+        <option value="Tuesday">Tuesday</option>
+        <option value="Wednesday">Wednesday</option>
+        <option value="Thursday">Thursday</option>
+        <option value="Friday">Friday</option>
+        <option value="Saturday">Saturday</option>
+      </select>
+      <label for="moodSelect" style="margin-top: 1em;">Select your mood:</label>
+      <select id="moodSelect">
+        <option value="" disabled selected>Select mood</option>
+        <option value="happy">Happy</option>
+        <option value="energetic">Energetic</option>
+        <option value="calm">Calm</option>
+        <option value="romantic">Romantic</option>
+        <option value="confident">Confident</option>
+        <option value="relaxed">Relaxed</option>
+        <option value="sad">Sad</option>
+        <option value="playful">Playful</option>
+      </select>
+      <button id="getSuggestionBtn" style="margin-top: 1em;">Get Suggestion</button>
+      
+      <div id="suggestionArea" class="result" style="margin-top: 20px;"></div>
+      <br />
+      <button id="restartBtn" class="hidden" style="margin-top: 10px;">Start Over</button>
+    </div>
+  </div>
+  <script src="scripts/script.js"></script>
+</body>
+</html>
